@@ -27,7 +27,7 @@ I build ML products end to end, with a focus on bio/health R&D workflows and pro
 - Real-time web apps (Next.js, React, Three.js)
 
 ## Contact
-- Email: eliott.valette@hec.edu
+- Email: eliott@fultonbio.com
 - LinkedIn: https://www.linkedin.com/in/eliott-valette/
 - Kaggle: https://www.kaggle.com/eliottvalette
 - LeetCode: https://leetcode.com/eliottvalette/
